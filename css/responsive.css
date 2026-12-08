@@ -1,0 +1,63 @@
+@media (max-width:1100px) {
+  .wrap{width:calc(100% - 72px)}
+  h1{font-size:clamp(3.75rem,7.15vw,5.25rem)}
+}
+@media (max-width:850px) {
+  .wrap{width:calc(100% - 54px)}
+  .header-inner{min-height:71px;flex-wrap:wrap}
+  .header-cta{display:none}
+  .header nav{flex-wrap:wrap;padding-bottom:12px}
+  .js .header nav{display:none;position:absolute;inset:100% 0 auto;background:var(--ivory);padding:14px 27px 20px;border-bottom:1px solid var(--edge)}
+  .js .header nav.is-open{display:grid;gap:0}
+  .header nav a{display:block;padding:9px 0}
+  .header nav .mobile-cta{display:block;color:var(--green)}
+  .hero{gap:22px;padding-top:33px;padding-bottom:34px}
+  .hero-media img{aspect-ratio:.8}
+  .hero-description{margin-top:16px}
+  .actions{margin-top:20px}
+  .difference-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:650px) {
+  .wrap{width:calc(100% - 36px)}
+  .section{padding-block:66px}
+  .hero,.section-intro,.about-grid,.appointment-grid,.faq-grid{grid-template-columns:1fr}
+  .hero{gap:22px;padding-top:24px;padding-bottom:28px}
+  .hero-copy{padding:0}
+  h1{font-size:clamp(3.35rem,11.4vw,4.6rem)}
+  .eyebrow{margin-bottom:15px}
+  .hero-media img{aspect-ratio:1.11;object-position:center 39%}
+  .hero-seal{display:none}
+  .brand-line .wrap{gap:12px;min-height:59px}
+  .brand-line .micro{display:none}
+  .section-intro{gap:15px;margin-bottom:26px}
+  .treatment-grid{grid-template-columns:repeat(2,1fr)}
+  .treatment{padding:18px 12px}
+  .treatment h3{font-size:1.65rem;overflow-wrap:anywhere}
+  .treatment p{font-size:.81rem}
+  .treatment svg{margin-bottom:12px;width:26px;height:26px}
+  .about-grid{gap:25px}
+  .about-grid figure{order:1}
+  .difference-grid li{padding:16px 9px 16px 0;gap:8px}
+  .difference-grid h3{font-size:1.42rem;overflow-wrap:anywhere}
+  .difference-grid svg{width:15px;height:15px}
+  .gallery-track{grid-template-columns:1fr}
+  .js .gallery-track img{aspect-ratio:1.35}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:23px}
+  .steps li:nth-child(odd){border-left:0;padding-left:0}
+  .appointment-grid,.faq-grid{gap:24px}
+  #appointment-form{padding:16px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-grid>div:first-child{grid-column:1/-1}
+  .footer-bottom{flex-direction:column;padding-right:50px}
+  .floating{width:48px;height:48px;bottom:13px;right:13px}
+}
+@media (max-width:410px) {
+  .form-grid{grid-template-columns:1fr}
+  .actions{gap:10px 14px}
+  .steps{grid-template-columns:1fr;row-gap:16px}
+  .steps li+li{border-left:0;padding-left:0}
+}
+@media (prefers-reduced-motion:reduce) {
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
